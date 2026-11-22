@@ -1,0 +1,79 @@
+{
+  "id": "2026-11-25",
+  "dateiname": "HausAmSee_Mittagstisch_25.11.-27.11.2026",
+  "season": "winter",
+  "kw": "25.11. bis 27.11.2026",
+  "days": [
+    {
+      "tag": "Mittwoch",
+      "name": "Fusilli alla Bolognese",
+      "beschreibung": "Herzhafte Fusilli an hausgemachter Bolognesesauce, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "preis": "14,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": false
+      }
+    },
+    {
+      "tag": "Donnerstag",
+      "name": "Cevapcici",
+      "beschreibung": "Würzige Cevapcici mit Djuvec-Reis und Ajvar-Dip, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "senf",
+          "sellerie"
+        ],
+        "manuell": false
+      }
+    },
+    {
+      "tag": "Freitag",
+      "name": "Venerdì si mangia Pesce",
+      "beschreibung": "Herzhafte Meeresfrüchte-Spaghetti an unserem feinen Tomatensugo, leicht scharf, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "eier",
+          "fisch",
+          "krebstiere",
+          "weichtiere",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "eier",
+          "fisch",
+          "krebstiere",
+          "weichtiere",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": false
+      }
+    }
+  ],
+  "erstellt": "2026-11-22T14:38:50.241Z"
+}

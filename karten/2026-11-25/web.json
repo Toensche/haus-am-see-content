@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "aktiv",
+  "saison": "winter",
+  "kw": "25.11. bis 27.11.2026",
+  "von": "2026-11-25",
+  "bis": "2026-11-27",
+  "zeiten": "Mi–Fr 11:30–14 Uhr",
+  "ruhetage": "Montag & Dienstag Ruhetag",
+  "tage": [
+    {
+      "tag": "Mittwoch",
+      "name": "Fusilli alla Bolognese",
+      "beschreibung": "Herzhafte Fusilli an hausgemachter Bolognesesauce, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "preis": "14,90 €"
+    },
+    {
+      "tag": "Donnerstag",
+      "name": "Cevapcici",
+      "beschreibung": "Würzige Cevapcici mit Djuvec-Reis und Ajvar-Dip, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €"
+    },
+    {
+      "tag": "Freitag",
+      "name": "Venerdì si mangia Pesce",
+      "beschreibung": "Herzhafte Meeresfrüchte-Spaghetti an unserem feinen Tomatensugo, leicht scharf, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €"
+    }
+  ],
+  "pauseText": null,
+  "aktualisiert": null
+}
