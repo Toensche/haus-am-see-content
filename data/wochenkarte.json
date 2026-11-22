@@ -2,33 +2,33 @@
   "version": 2,
   "status": "aktiv",
   "saison": "winter",
-  "kw": "18.11. bis 20.11.2026",
-  "von": "2026-11-18",
-  "bis": "2026-11-20",
+  "kw": "25.11. bis 27.11.2026",
+  "von": "2026-11-25",
+  "bis": "2026-11-27",
   "zeiten": "Mi–Fr 11:30–14 Uhr",
   "ruhetage": "Montag & Dienstag Ruhetag",
   "tage": [
     {
       "tag": "Mittwoch",
-      "name": "Tortellini ai Spinaci",
-      "beschreibung": "Herzhafte Tortellini an feiner Sahnesauce mit Spinat, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "name": "Fusilli alla Bolognese",
+      "beschreibung": "Herzhafte Fusilli an hausgemachter Bolognesesauce, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
       "preis": "14,90 €"
     },
     {
       "tag": "Donnerstag",
-      "name": "Schnitzel mit Pommes",
-      "beschreibung": "Zartes paniertes Schweineschnitzel mit Pommes, vorweg einen marktfrischen Beilagensalat",
+      "name": "Cevapcici",
+      "beschreibung": "Würzige Cevapcici mit Djuvec-Reis und Ajvar-Dip, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     },
     {
       "tag": "Freitag",
       "name": "Venerdì si mangia Pesce",
-      "beschreibung": "Zartes Fischfilet des Tages, dazu Blumenkohlröschen und Kroketten an feiner Meerrettichsauce, vorweg einen marktfrischen Beilagensalat",
+      "beschreibung": "Herzhafte Meeresfrüchte-Spaghetti an unserem feinen Tomatensugo, leicht scharf, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     }
   ],
   "pauseText": null,
-  "aktualisiert": "2026-11-15T09:44:10.889Z",
-  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@f941b27854e9684aad5b6f39114b36bedbfd12dc/karten/2026-11-18/web.pdf",
-  "docx": "14be152bec740c4a8102e6642bc0b82d1bf0007c"
+  "aktualisiert": "2026-11-22T14:40:07.423Z",
+  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@8ce27bb4542453a617560bf00e6eaeb061b6125a/karten/2026-11-25/web.pdf",
+  "docx": "bc32c8bf62099c223ac83f2c8b3263ba63bb4133"
 }
