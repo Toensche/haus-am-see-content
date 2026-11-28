@@ -2,33 +2,33 @@
   "version": 2,
   "status": "aktiv",
   "saison": "winter",
-  "kw": "25.11. bis 27.11.2026",
-  "von": "2026-11-25",
-  "bis": "2026-11-27",
+  "kw": "02.12. bis 04.12.2026",
+  "von": "2026-12-02",
+  "bis": "2026-12-04",
   "zeiten": "Mi–Fr 11:30–14 Uhr",
   "ruhetage": "Montag & Dienstag Ruhetag",
   "tage": [
     {
       "tag": "Mittwoch",
-      "name": "Fusilli alla Bolognese",
-      "beschreibung": "Herzhafte Fusilli an hausgemachter Bolognesesauce, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "name": "Pasta con 'Nduja Calabrese",
+      "beschreibung": "Herzhafte Pasta mit calabresischer 'Nduja, gegrillten Paprikastreifen, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
       "preis": "14,90 €"
     },
     {
       "tag": "Donnerstag",
-      "name": "Cevapcici",
-      "beschreibung": "Würzige Cevapcici mit Djuvec-Reis und Ajvar-Dip, vorweg einen marktfrischen Beilagensalat",
+      "name": "Schnitzel mit Kartoffeln",
+      "beschreibung": "Zartes Schweineschnitzel paniert mit Ofenkartoffeln und Bratensauce, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     },
     {
       "tag": "Freitag",
       "name": "Venerdì si mangia Pesce",
-      "beschreibung": "Herzhafte Meeresfrüchte-Spaghetti an unserem feinen Tomatensugo, leicht scharf, vorweg einen marktfrischen Beilagensalat",
+      "beschreibung": "Zartes Fischfilet des Tages mit Gemüse-Risotto an feiner Kräutersauce, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     }
   ],
   "pauseText": null,
-  "aktualisiert": "2026-11-22T14:40:07.423Z",
-  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@8ce27bb4542453a617560bf00e6eaeb061b6125a/karten/2026-11-25/web.pdf",
-  "docx": "bc32c8bf62099c223ac83f2c8b3263ba63bb4133"
+  "aktualisiert": "2026-11-28T11:18:51.573Z",
+  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@81cba568d57acbdcaad73412e440918a7a717743/karten/2026-12-02/web.pdf",
+  "docx": "5c6f1d2666c39b8b32cb8c600aa4feb24b113bda"
 }
