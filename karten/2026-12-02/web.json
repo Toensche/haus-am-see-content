@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "aktiv",
+  "saison": "winter",
+  "kw": "02.12. bis 04.12.2026",
+  "von": "2026-12-02",
+  "bis": "2026-12-04",
+  "zeiten": "Mi–Fr 11:30–14 Uhr",
+  "ruhetage": "Montag & Dienstag Ruhetag",
+  "tage": [
+    {
+      "tag": "Mittwoch",
+      "name": "Pasta con 'Nduja Calabrese",
+      "beschreibung": "Herzhafte Pasta mit calabresischer 'Nduja, gegrillten Paprikastreifen, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "preis": "14,90 €"
+    },
+    {
+      "tag": "Donnerstag",
+      "name": "Schnitzel mit Kartoffeln",
+      "beschreibung": "Zartes Schweineschnitzel paniert mit Ofenkartoffeln und Bratensauce, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €"
+    },
+    {
+      "tag": "Freitag",
+      "name": "Venerdì si mangia Pesce",
+      "beschreibung": "Zartes Fischfilet des Tages mit Gemüse-Risotto an feiner Kräutersauce, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €"
+    }
+  ],
+  "pauseText": null,
+  "aktualisiert": null
+}

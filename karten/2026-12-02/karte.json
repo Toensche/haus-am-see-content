@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-02",
+  "dateiname": "HausAmSee_Mittagstisch_02.12.-04.12.2026",
+  "season": "winter",
+  "kw": "02.12. bis 04.12.2026",
+  "days": [
+    {
+      "tag": "Mittwoch",
+      "name": "Pasta con 'Nduja Calabrese",
+      "beschreibung": "Herzhafte Pasta mit calabresischer 'Nduja, gegrillten Paprikastreifen, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "preis": "14,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": false
+      }
+    },
+    {
+      "tag": "Donnerstag",
+      "name": "Schnitzel mit Kartoffeln",
+      "beschreibung": "Zartes Schweineschnitzel paniert mit Ofenkartoffeln und Bratensauce, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": false
+      }
+    },
+    {
+      "tag": "Freitag",
+      "name": "Venerdì si mangia Pesce",
+      "beschreibung": "Zartes Fischfilet des Tages mit Gemüse-Risotto an feiner Kräutersauce, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "fisch",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "milch",
+          "fisch",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": true
+      }
+    }
+  ],
+  "erstellt": "2026-11-28T11:17:49.461Z"
+}
