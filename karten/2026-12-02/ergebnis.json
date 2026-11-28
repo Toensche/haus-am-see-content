@@ -1,0 +1,23 @@
+{
+  "status": "fertig",
+  "docx": "5c6f1d2666c39b8b32cb8c600aa4feb24b113bda",
+  "erstellt": "2026-11-28T11:18:33.426Z",
+  "seiten": 1,
+  "warnungen": [],
+  "bytes": {
+    "print.pdf": 304405,
+    "web.pdf": 304405
+  },
+  "dateien": [
+    "karte-1x1.jpg",
+    "karte-1x1.png",
+    "karte-4x5.jpg",
+    "karte-4x5.png",
+    "karte-a4.jpg",
+    "karte.docx",
+    "karte.json",
+    "print.pdf",
+    "web.json",
+    "web.pdf"
+  ]
+}
