@@ -1,0 +1,80 @@
+{
+  "id": "2026-12-09",
+  "dateiname": "HausAmSee_Mittagstisch_09.12.-11.12.2026",
+  "season": "winter",
+  "kw": "09.12. bis 11.12.2026",
+  "days": [
+    {
+      "tag": "Mittwoch",
+      "name": "Pasta e Verdura",
+      "beschreibung": "Herzhafte Pasta mit buntem Gemüse an feiner Sahnesauce, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "preis": "14,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "milch",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": false
+      }
+    },
+    {
+      "tag": "Donnerstag",
+      "name": "Paprika-Schnitzel",
+      "beschreibung": "Zartes paniertes Schweineschnitzel an unserer hausgemachten Paprika-Rahmsauce, dazu Butterspätzle, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": false
+      }
+    },
+    {
+      "tag": "Freitag",
+      "name": "Venerdì si mangia Pesce",
+      "beschreibung": "Zartes Fischfilet des Tages an feinem buntem Gemüse und Sauce Hollandaise, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "fisch",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "milch",
+          "eier",
+          "fisch",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": true
+      }
+    }
+  ],
+  "erstellt": "2026-12-05T12:25:50.770Z"
+}
