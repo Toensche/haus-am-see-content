@@ -2,14 +2,14 @@
   "id": "2026-12-12-geschlossen",
   "typ": "zu",
   "start": "2026-12-12",
-  "ende": "2026-12-12",
+  "ende": "2026-12-13",
   "thema": "winter",
   "zeilen": [
     "Geschlossen",
-    "Samstag, 12. Dezember",
-    "Ab Sonntag, 13.12., sind wir wieder für Sie da.",
+    "12. und 13. Dezember",
+    "Ab Mittwoch, 16.12., sind wir wieder für Sie da.",
     "Reservierungen: 07576 9625 839"
   ],
-  "message": "Samstag, 12.12.: Wir haben geschlossen. Ab dem 13.12. sind wir wieder für Sie da.",
-  "erstellt": "2026-10-25T07:30:34.122Z"
+  "message": "Samstag, 12.12., und Sonntag, 13.12.: Wir haben geschlossen. Ab Mittwoch, 16.12., sind wir wieder für Sie da.",
+  "erstellt": "2026-12-05T09:09:34.136Z"
 }
