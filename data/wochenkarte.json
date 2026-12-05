@@ -2,33 +2,33 @@
   "version": 2,
   "status": "aktiv",
   "saison": "winter",
-  "kw": "02.12. bis 04.12.2026",
-  "von": "2026-12-02",
-  "bis": "2026-12-04",
+  "kw": "09.12. bis 11.12.2026",
+  "von": "2026-12-09",
+  "bis": "2026-12-11",
   "zeiten": "Mi–Fr 11:30–14 Uhr",
   "ruhetage": "Montag & Dienstag Ruhetag",
   "tage": [
     {
       "tag": "Mittwoch",
-      "name": "Pasta con 'Nduja Calabrese",
-      "beschreibung": "Herzhafte Pasta mit calabresischer 'Nduja, gegrillten Paprikastreifen, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "name": "Pasta e Verdura",
+      "beschreibung": "Herzhafte Pasta mit buntem Gemüse an feiner Sahnesauce, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
       "preis": "14,90 €"
     },
     {
       "tag": "Donnerstag",
-      "name": "Schnitzel mit Kartoffeln",
-      "beschreibung": "Zartes Schweineschnitzel paniert mit Ofenkartoffeln und Bratensauce, vorweg einen marktfrischen Beilagensalat",
+      "name": "Paprika-Schnitzel",
+      "beschreibung": "Zartes paniertes Schweineschnitzel an unserer hausgemachten Paprika-Rahmsauce, dazu Butterspätzle, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     },
     {
       "tag": "Freitag",
       "name": "Venerdì si mangia Pesce",
-      "beschreibung": "Zartes Fischfilet des Tages mit Gemüse-Risotto an feiner Kräutersauce, vorweg einen marktfrischen Beilagensalat",
+      "beschreibung": "Zartes Fischfilet des Tages an feinem buntem Gemüse und Sauce Hollandaise, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     }
   ],
   "pauseText": null,
-  "aktualisiert": "2026-11-28T11:18:51.573Z",
-  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@81cba568d57acbdcaad73412e440918a7a717743/karten/2026-12-02/web.pdf",
-  "docx": "5c6f1d2666c39b8b32cb8c600aa4feb24b113bda"
+  "aktualisiert": "2026-12-05T12:26:50.078Z",
+  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@d0526d4d2f584cbc4024ba296f7f8877ade4fb35/karten/2026-12-09/web.pdf",
+  "docx": "38e95b072b33f8fc9268d5eb38e9ec408166f1c4"
 }
