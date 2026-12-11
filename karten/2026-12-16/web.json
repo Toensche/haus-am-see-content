@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "status": "aktiv",
+  "saison": "winter",
+  "kw": "16.12. bis 18.12.2026",
+  "von": "2026-12-16",
+  "bis": "2026-12-18",
+  "zeiten": "Mi–Fr 11:30–14 Uhr",
+  "ruhetage": "Montag & Dienstag Ruhetag",
+  "tage": [
+    {
+      "tag": "Mittwoch",
+      "name": "Pasta Caprese",
+      "beschreibung": "Herzhafte Pasta in unserem Tomatensugo della Mama, mit Burrata on top und Basilikum, vorweg einen marktfrischen Beilagensalat",
+      "preis": "14,90 €"
+    },
+    {
+      "tag": "Donnerstag",
+      "name": "Schnitzel mit Pommes",
+      "beschreibung": "Zartes Schweineschnitzel, paniert, mit Pommes, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €"
+    },
+    {
+      "tag": "Freitag",
+      "name": "Venerdì si mangia Pesce",
+      "beschreibung": "Zartes paniertes Fischfilet an feiner Remouladensauce, dazu Kartoffelsalat, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €"
+    }
+  ],
+  "pauseText": null,
+  "aktualisiert": null
+}

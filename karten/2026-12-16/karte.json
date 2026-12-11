@@ -1,0 +1,81 @@
+{
+  "id": "2026-12-16",
+  "dateiname": "HausAmSee_Mittagstisch_16.12.-18.12.2026",
+  "season": "winter",
+  "kw": "16.12. bis 18.12.2026",
+  "days": [
+    {
+      "tag": "Mittwoch",
+      "name": "Pasta Caprese",
+      "beschreibung": "Herzhafte Pasta in unserem Tomatensugo della Mama, mit Burrata on top und Basilikum, vorweg einen marktfrischen Beilagensalat",
+      "preis": "14,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": true
+      }
+    },
+    {
+      "tag": "Donnerstag",
+      "name": "Schnitzel mit Pommes",
+      "beschreibung": "Zartes Schweineschnitzel, paniert, mit Pommes, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "eier",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": true
+      }
+    },
+    {
+      "tag": "Freitag",
+      "name": "Venerdì si mangia Pesce",
+      "beschreibung": "Zartes paniertes Fischfilet an feiner Remouladensauce, dazu Kartoffelsalat, vorweg einen marktfrischen Beilagensalat",
+      "preis": "15,90 €",
+      "allergenHinweise": [],
+      "allergene": {
+        "auswahl": [
+          "gluten",
+          "milch",
+          "eier",
+          "fisch",
+          "senf",
+          "sellerie"
+        ],
+        "automatisch": [
+          "gluten",
+          "eier",
+          "fisch",
+          "senf",
+          "sellerie"
+        ],
+        "manuell": true
+      }
+    }
+  ],
+  "erstellt": "2026-12-11T10:53:00.302Z"
+}
