@@ -2,33 +2,33 @@
   "version": 2,
   "status": "aktiv",
   "saison": "winter",
-  "kw": "09.12. bis 11.12.2026",
-  "von": "2026-12-09",
-  "bis": "2026-12-11",
+  "kw": "16.12. bis 18.12.2026",
+  "von": "2026-12-16",
+  "bis": "2026-12-18",
   "zeiten": "Mi–Fr 11:30–14 Uhr",
   "ruhetage": "Montag & Dienstag Ruhetag",
   "tage": [
     {
       "tag": "Mittwoch",
-      "name": "Pasta e Verdura",
-      "beschreibung": "Herzhafte Pasta mit buntem Gemüse an feiner Sahnesauce, mit Parmesan verfeinert, vorweg einen marktfrischen Beilagensalat",
+      "name": "Pasta Caprese",
+      "beschreibung": "Herzhafte Pasta in unserem Tomatensugo della Mama, mit Burrata on top und Basilikum, vorweg einen marktfrischen Beilagensalat",
       "preis": "14,90 €"
     },
     {
       "tag": "Donnerstag",
-      "name": "Paprika-Schnitzel",
-      "beschreibung": "Zartes paniertes Schweineschnitzel an unserer hausgemachten Paprika-Rahmsauce, dazu Butterspätzle, vorweg einen marktfrischen Beilagensalat",
+      "name": "Schnitzel mit Pommes",
+      "beschreibung": "Zartes Schweineschnitzel, paniert, mit Pommes, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     },
     {
       "tag": "Freitag",
       "name": "Venerdì si mangia Pesce",
-      "beschreibung": "Zartes Fischfilet des Tages an feinem buntem Gemüse und Sauce Hollandaise, vorweg einen marktfrischen Beilagensalat",
+      "beschreibung": "Zartes paniertes Fischfilet an feiner Remouladensauce, dazu Kartoffelsalat, vorweg einen marktfrischen Beilagensalat",
       "preis": "15,90 €"
     }
   ],
   "pauseText": null,
-  "aktualisiert": "2026-12-05T12:26:50.078Z",
-  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@d0526d4d2f584cbc4024ba296f7f8877ade4fb35/karten/2026-12-09/web.pdf",
-  "docx": "38e95b072b33f8fc9268d5eb38e9ec408166f1c4"
+  "aktualisiert": "2026-12-14T14:28:33.834Z",
+  "pdf": "https://cdn.jsdelivr.net/gh/Toensche/haus-am-see-content@8235a0f93e4ac48d0d87214529d07e667d6bd9af/karten/2026-12-16/web.pdf",
+  "docx": "cc839ce0e25d0c796c3993faf0eac8bcc64f7fd8"
 }
