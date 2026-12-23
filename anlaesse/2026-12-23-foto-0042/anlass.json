@@ -7,13 +7,13 @@
   },
   "bild": "foto",
   "aussehen": {
-    "form": "vollbild-welle",
-    "farbe": "waldgruen"
+    "form": "vollbild",
+    "farbe": null
   },
   "bildtext": {
     "kicker": "ZUM JAHRESWECHSEL",
     "titel": "Frohe Weihnachten",
     "untertitel": "Besinnliche Festtage und ein guter Rutsch ins neue Jahr"
   },
-  "erstellt": "2026-12-23T11:33:13.556Z"
+  "erstellt": "2026-12-23T11:33:56.728Z"
 }
