@@ -6,12 +6,11 @@
   },
   "exceptions": [
     {
-      "id": "2026-12-12-geschlossen",
-      "from": "2026-12-12",
-      "to": "2026-12-13",
+      "id": "2026-12-24-geschlossen",
+      "date": "2026-12-24",
       "open": null,
       "label": "geschlossen",
-      "message": "Samstag, 12.12., und Sonntag, 13.12.: Wir haben geschlossen. Ab Mittwoch, 16.12., sind wir wieder für Sie da.",
+      "message": "Heiligabend, 24.12.: Wir haben geschlossen. Ab Freitag, 25.12., sind wir wieder für Sie da.",
       "showFromDaysBefore": 7,
       "theme": "weihnachten"
     },
