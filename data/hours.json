@@ -4,5 +4,16 @@
   "defaults": {
     "showFromDaysBefore": 7
   },
-  "exceptions": []
+  "exceptions": [
+    {
+      "id": "2026-12-28-betriebsferien",
+      "from": "2026-12-28",
+      "to": "2027-02-28",
+      "open": null,
+      "label": "Betriebsferien",
+      "message": "Betriebsferien vom 28. Dezember bis 28. Februar. Ab Mittwoch, 3.3., sind wir wieder für Sie da.",
+      "showFromDaysBefore": 21,
+      "theme": "weihnachten"
+    }
+  ]
 }
