@@ -4,25 +4,5 @@
   "defaults": {
     "showFromDaysBefore": 7
   },
-  "exceptions": [
-    {
-      "id": "2026-12-24-geschlossen",
-      "date": "2026-12-24",
-      "open": null,
-      "label": "geschlossen",
-      "message": "Heiligabend, 24.12.: Wir haben geschlossen. Ab Freitag, 25.12., sind wir wieder für Sie da.",
-      "showFromDaysBefore": 7,
-      "theme": "weihnachten"
-    },
-    {
-      "id": "2026-12-28-betriebsferien",
-      "from": "2026-12-28",
-      "to": "2027-02-28",
-      "open": null,
-      "label": "Betriebsferien",
-      "message": "Betriebsferien vom 28. Dezember bis 28. Februar. Ab Mittwoch, 3.3., sind wir wieder für Sie da.",
-      "showFromDaysBefore": 21,
-      "theme": "weihnachten"
-    }
-  ]
+  "exceptions": []
 }
